@@ -1,0 +1,44 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA brfss_g
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote brfss_g (15 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_h
+
+
+NOTE: Read 15 rows from brfss_g.
+NOTE: Wrote brfss_h (15 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_neversmk_smoke100.spec.json
+NOTE: ODS plot written: freq_mosaic_smkgrp_smokday2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA BRFSS_i
+
+
+NOTE: Read 15 rows from BRFSS_h.
+NOTE: Wrote BRFSS_i (15 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_margrp_marital.spec.json
+NOTE: ODS plot written: freq_mosaic_edgroup_educa.spec.json
+NOTE: ODS plot written: freq_mosaic_genhlth2_genhlth.spec.json
+NOTE: ODS plot written: freq_mosaic_income3_income2.spec.json
+NOTE: ODS plot written: freq_mosaic_racegrp__mrace1.spec.json
+NOTE: ODS plot written: freq_mosaic_exerany3_exerany2.spec.json
+NOTE: ODS plot written: freq_mosaic_hlthpln2_hlthpln1.spec.json
+NOTE: ODS plot written: freq_mosaic_bmicat__bmi5cat.spec.json
+NOTE: ODS plot written: freq_mosaic_diabete3_diabete4.spec.json
+NOTE: PROC FREQ statement used.

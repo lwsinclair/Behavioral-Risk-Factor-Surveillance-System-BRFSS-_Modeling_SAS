@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_create_flag_vars",
+  "source_file": "108_Create_Flag_Vars.sas",
+  "source_blob_sha": "9e6c44748af66e56260fa684fc3610d1a2292793",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "Builds the full set of reference-coded dummy / flag variables (age, income, race, marital, education, BMI, general-health and the binary outcome/exposure flags) and validates each against its source category with a PROC FREQ list crosstab. Original reads r.brfss_i over an external libname; autoexec stands in a 15-row mock brfss_i carrying the step-107 grouping variables. All DATA-step and PROC FREQ logic unchanged, including the author's reference-group conventions."
+}

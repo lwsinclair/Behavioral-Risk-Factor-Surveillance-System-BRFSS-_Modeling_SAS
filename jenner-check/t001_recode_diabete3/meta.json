@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_recode_diabete3",
+  "source_file": "106_ReCode_Diabete3_Var.sas",
+  "source_blob_sha": "e32816bd2d989e86d23ca519becf73e74e4e1b10",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "Recodes DIABETE3 (1-4) into the two-level DIABETE4 and validates the mapping with a PROC FREQ list crosstab. Original reads r.brfss_f from an external SAS OnDemand libname; autoexec stands in a 15-row mock BRFSS 2014 extract with the same columns and codebook codings. Recode + PROC FREQ logic unchanged."
+}

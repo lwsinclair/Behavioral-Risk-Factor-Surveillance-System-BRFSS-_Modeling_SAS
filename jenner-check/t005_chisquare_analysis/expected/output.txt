@@ -1,0 +1,271 @@
+                                                   The FREQ Procedure
+
+Table of DIABETE4 by ASTHMA3
+
+DIABETE4 |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+1        |        23 |        26 |         49
+---------+-----------+-----------+-----------
+2        |        22 |        19 |         41
+---------+-----------+-----------+-----------
+Total    |        45 |        45 |         90
+
+Statistics for Table of DIABETE4 by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.4032       0.5254
+Likelihood Ratio Chi-Square               1 0.4035       0.5253
+Fisher's Exact Test                                      0.6746
+
+Phi Coefficient                      0.0669
+Contingency Coefficient              0.0668
+Cramer's V                           0.0669
+
+
+Table of SEX by ASTHMA3
+
+SEX |         1 |         2 |      Total
+----+-----------+-----------+-----------
+1   |        18 |        26 |         44
+----+-----------+-----------+-----------
+2   |        27 |        19 |         46
+----+-----------+-----------+-----------
+Total |        45 |        45 |         90
+
+Statistics for Table of SEX by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 2.8458       0.0916
+Likelihood Ratio Chi-Square               1 2.8611       0.0907
+Fisher's Exact Test                                      0.1395
+
+Phi Coefficient                      0.1778
+Contingency Coefficient              0.1751
+Cramer's V                           0.1778
+
+
+Table of _AGE_G by ASTHMA3
+
+_AGE_G |         1 |         2 |      Total
+-------+-----------+-----------+-----------
+3      |         9 |        13 |         22
+-------+-----------+-----------+-----------
+4      |        13 |         8 |         21
+-------+-----------+-----------+-----------
+5      |        13 |        14 |         27
+-------+-----------+-----------+-----------
+6      |        10 |        10 |         20
+-------+-----------+-----------+-----------
+Total  |        45 |        45 |         90
+
+Statistics for Table of _AGE_G by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 1.9548       0.5818
+Likelihood Ratio Chi-Square               3 1.9704       0.5786
+
+Cramer's V                           0.1474
+Contingency Coefficient              0.1458
+
+
+Table of _HISPANC by ASTHMA3
+
+_HISPANC |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+1        |        45 |        45 |         90
+---------+-----------+-----------+-----------
+Total    |        45 |        45 |         90
+
+Statistics for Table of _HISPANC by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                0 0.0000       1.0000
+Likelihood Ratio Chi-Square               0 0.0000       1.0000
+
+Cramer's V                           0.0000
+Contingency Coefficient              0.0000
+
+
+Table of RACEGRP by ASTHMA3
+
+RACEGRP |         1 |         2 |      Total
+--------+-----------+-----------+-----------
+1       |        19 |        18 |         37
+--------+-----------+-----------+-----------
+2       |        26 |        27 |         53
+--------+-----------+-----------+-----------
+Total   |        45 |        45 |         90
+
+Statistics for Table of RACEGRP by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.0459       0.8304
+Likelihood Ratio Chi-Square               1 0.0459       0.8304
+Fisher's Exact Test                                      1.0000
+
+Phi Coefficient                      0.0226
+Contingency Coefficient              0.0226
+Cramer's V                           0.0226
+
+
+Table of MARITAL by ASTHMA3
+
+MARITAL |         1 |         2 |      Total
+--------+-----------+-----------+-----------
+1       |        15 |        18 |         33
+--------+-----------+-----------+-----------
+2       |        12 |        11 |         23
+--------+-----------+-----------+-----------
+5       |        18 |        16 |         34
+--------+-----------+-----------+-----------
+Total   |        45 |        45 |         90
+
+Statistics for Table of MARITAL by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.4339       0.8050
+Likelihood Ratio Chi-Square               2 0.4343       0.8048
+
+Cramer's V                           0.0694
+Contingency Coefficient              0.0693
+
+
+Table of EDUCA by ASTHMA3
+
+EDUCA |         1 |         2 |      Total
+------+-----------+-----------+-----------
+4     |        15 |        13 |         28
+------+-----------+-----------+-----------
+5     |        10 |        16 |         26
+------+-----------+-----------+-----------
+6     |        20 |        16 |         36
+------+-----------+-----------+-----------
+Total |        45 |        45 |         90
+
+Statistics for Table of EDUCA by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.9719       0.3731
+Likelihood Ratio Chi-Square               2 1.9855       0.3706
+
+Cramer's V                           0.1480
+Contingency Coefficient              0.1464
+
+
+Table of INCOME2 by ASTHMA3
+
+INCOME2 |         1 |         2 |      Total
+--------+-----------+-----------+-----------
+6       |        13 |        12 |         25
+--------+-----------+-----------+-----------
+7       |        14 |        21 |         35
+--------+-----------+-----------+-----------
+8       |        18 |        12 |         30
+--------+-----------+-----------+-----------
+Total   |        45 |        45 |         90
+
+Statistics for Table of INCOME2 by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.6400       0.2671
+Likelihood Ratio Chi-Square               2 2.6576       0.2648
+
+Cramer's V                           0.1713
+Contingency Coefficient              0.1688
+
+
+Table of _BMI5CAT by ASTHMA3
+
+_BMI5CAT |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+2        |        14 |        11 |         25
+---------+-----------+-----------+-----------
+3        |        12 |        18 |         30
+---------+-----------+-----------+-----------
+4        |        19 |        16 |         35
+---------+-----------+-----------+-----------
+Total    |        45 |        45 |         90
+
+Statistics for Table of _BMI5CAT by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.8171       0.4031
+Likelihood Ratio Chi-Square               2 1.8265       0.4012
+
+Cramer's V                           0.1421
+Contingency Coefficient              0.1407
+
+
+Table of EXERANY2 by ASTHMA3
+
+EXERANY2 |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+1        |        23 |        21 |         44
+---------+-----------+-----------+-----------
+2        |        22 |        24 |         46
+---------+-----------+-----------+-----------
+Total    |        45 |        45 |         90
+
+Statistics for Table of EXERANY2 by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.1779       0.6732
+Likelihood Ratio Chi-Square               1 0.1779       0.6732
+Fisher's Exact Test                                      0.8367
+
+Phi Coefficient                      0.0445
+Contingency Coefficient              0.0444
+Cramer's V                           0.0445
+
+
+Table of HLTHPLN1 by ASTHMA3
+
+HLTHPLN1 |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+1        |        45 |        45 |         90
+---------+-----------+-----------+-----------
+Total    |        45 |        45 |         90
+
+Statistics for Table of HLTHPLN1 by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                0 0.0000       1.0000
+Likelihood Ratio Chi-Square               0 0.0000       1.0000
+
+Cramer's V                           0.0000
+Contingency Coefficient              0.0000
+
+
+Table of GENHLTH by ASTHMA3
+
+GENHLTH |         1 |         2 |      Total
+--------+-----------+-----------+-----------
+1       |        17 |        14 |         31
+--------+-----------+-----------+-----------
+2       |        11 |        13 |         24
+--------+-----------+-----------+-----------
+3       |        17 |        18 |         35
+--------+-----------+-----------+-----------
+Total   |        45 |        45 |         90
+
+Statistics for Table of GENHLTH by ASTHMA3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.4856       0.7844
+Likelihood Ratio Chi-Square               2 0.4862       0.7842
+
+Cramer's V                           0.0735
+Contingency Coefficient              0.0733
+

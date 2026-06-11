@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_chisquare_analysis",
+  "source_file": "401_Chi-Square_Analysis.sas",
+  "source_blob_sha": "ab44b0f9c2c189f08269d59e1551ea398b97432a",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "Runs Pearson chi-square tests of association between asthma status and twelve demographic / clinical factors (diabetes, sex, age group, ethnicity, race, marital, education, income, BMI, exercise, health plan, general health) via PROC FREQ crosstabs with the nocol/norow/nopercent/chisq options. Original reads r.analytic from an external libname; autoexec rebuilds analytic by re-running the project's own 104-108 recode chain over a balanced 90-row mock BRFSS 2014 extract sized so expected cell counts support the tests. Crosstab logic unchanged."
+}

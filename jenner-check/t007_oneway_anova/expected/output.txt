@@ -1,0 +1,60 @@
+
+Dependent Variable: SLEPTIM1
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+_AGE_G                   3         11.2937          3.7646       1.82     0.1492
+Error                   86        177.6951          2.0662          .          .
+Corrected Total         89        188.9889                          .          .
+
+R-Square: 0.0598  Root MSE: 1.4374  Mean: 6.9889
+
+
+
+Dependent Variable: SLEPTIM1
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+RACEGRP                  1          1.9925          1.9925       0.94     0.3355
+Error                   88        186.9964          2.1250          .          .
+Corrected Total         89        188.9889                          .          .
+
+R-Square: 0.0105  Root MSE: 1.4577  Mean: 6.9889
+
+
+
+Dependent Variable: SLEPTIM1
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+MARGRP                   2          5.9946          2.9973       1.42     0.2461
+Error                   87        182.9943          2.1034          .          .
+Corrected Total         89        188.9889                          .          .
+
+R-Square: 0.0317  Root MSE: 1.4503  Mean: 6.9889
+
+
+
+Dependent Variable: SLEPTIM1
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+BMICAT                   2         18.2622          9.1311       4.65     0.0120
+Error                   87        170.7267          1.9624          .          .
+Corrected Total         89        188.9889                          .          .
+
+R-Square: 0.0966  Root MSE: 1.4008  Mean: 6.9889
+
+
+
+Dependent Variable: SLEPTIM1
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+GENHLTH2                 2          1.1450          0.5725       0.27     0.7677
+Error                   87        187.8439          2.1591          .          .
+Corrected Total         89        188.9889                          .          .
+
+R-Square: 0.0061  Root MSE: 1.4694  Mean: 6.9889
+
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T17:32:52.657814+00:00",
+  "_captured_run_id": "r_019eb7be161b78d081026be249d4932b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote brfss_j (15 rows, 21 columns).",
+    "Wrote brfss_q (15 rows, 47 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

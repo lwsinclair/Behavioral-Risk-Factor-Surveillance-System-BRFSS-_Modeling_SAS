@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T17:38:38.089199+00:00",
+  "_captured_run_id": "r_019eb7c379b779a3bd010fe43abb88d5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote analytic (90 rows, 60 columns).",
+    "Read 90 rows from analytic."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

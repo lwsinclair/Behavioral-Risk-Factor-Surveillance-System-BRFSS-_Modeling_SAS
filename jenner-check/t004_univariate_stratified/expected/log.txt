@@ -1,0 +1,161 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA brfss_b
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote brfss_b (25 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_e
+
+
+NOTE: Read 25 rows from brfss_b.
+NOTE: Wrote brfss_e (25 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_f
+
+
+NOTE: Read 25 rows from brfss_e.
+NOTE: Wrote brfss_f (25 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_g
+
+
+NOTE: Read 25 rows from brfss_f.
+NOTE: Wrote brfss_g (25 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_h
+
+
+NOTE: Read 25 rows from brfss_g.
+NOTE: Wrote brfss_h (25 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_i
+
+
+NOTE: Read 25 rows from brfss_h.
+NOTE: Wrote brfss_i (25 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_j
+
+
+NOTE: Read 25 rows from brfss_i.
+NOTE: Wrote brfss_j (25 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_k
+
+
+NOTE: Read 25 rows from brfss_j.
+NOTE: Wrote brfss_k (25 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_l
+
+
+NOTE: Read 25 rows from brfss_k.
+NOTE: Wrote brfss_l (25 rows, 44 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_m
+
+
+NOTE: Read 25 rows from brfss_l.
+NOTE: Wrote brfss_m (25 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_n
+
+
+NOTE: Read 25 rows from brfss_m.
+NOTE: Wrote brfss_n (25 rows, 48 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_o
+
+
+NOTE: Read 25 rows from brfss_n.
+NOTE: Wrote brfss_o (25 rows, 51 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_p
+
+
+NOTE: Read 25 rows from brfss_o.
+NOTE: Wrote brfss_p (25 rows, 53 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brfss_q
+
+
+NOTE: Read 25 rows from brfss_p.
+NOTE: Wrote brfss_q (25 rows, 60 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA analytic
+
+
+NOTE: Read 25 rows from brfss_q.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: PROC SORT data=analytic
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from analytic.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC SORT data=analytic
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from analytic.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC SORT data=analytic
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from analytic.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC SORT data=analytic
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from analytic.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC SORT data=analytic
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from analytic.
+NOTE: Wrote analytic (25 rows, 60 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE

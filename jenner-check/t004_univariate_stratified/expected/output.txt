@@ -1,0 +1,898 @@
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 25    Sum Weights                       25
+Mean                        6.840000    Sum Observations          171.000000
+Std Deviation               1.280625    Variance                    1.640000
+Skewness                    0.193975    Kurtosis                   -0.953431
+Uncorrected SS           1209.000000    Corrected SS               39.360000
+Coeff Variation            18.722585    Std Error Mean              0.256125
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.840000  Std Deviation  1.280625
+Median    7.000000  Variance       1.640000
+Mode      6.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      8.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     8.000000
+Value     5.000000  Value     8.000000
+Value     5.000000  Value     9.000000
+Value     5.000000  Value     9.000000
+Value     6.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         26.705713283         0
+Sign                     12.5  0.00000006
+Signed Rank               325  0.0000123
+
+                        DIABETE4=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        6.533333    Sum Observations           98.000000
+Std Deviation               0.990430    Variance                    0.980952
+Skewness                    0.148546    Kurtosis                   -0.844312
+Uncorrected SS            654.000000    Corrected SS               13.733333
+Coeff Variation            15.159649    Std Error Mean              0.255728
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.533333  Std Deviation  0.990430
+Median    6.000000  Variance       0.980952
+Mode      6.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  6.000000
+75% Q3      7.000000
+90%         8.000000
+95%         8.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     7.000000
+Value     5.000000  Value     7.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         25.547975049         0
+Sign                      7.5  0.000061035
+Signed Rank               120  0.00065506
+
+
+                        DIABETE4=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        7.300000    Sum Observations           73.000000
+Std Deviation               1.567021    Variance                    2.455556
+Skewness                   -0.402816    Kurtosis                   -1.285161
+Uncorrected SS            555.000000    Corrected SS               22.100000
+Coeff Variation            21.466044    Std Error Mean              0.495536
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.300000  Std Deviation  1.567021
+Median    7.500000  Variance       2.455556
+Mode      9.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  7.500000
+75% Q3      9.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     8.000000
+Value     5.000000  Value     8.000000
+Value     6.000000  Value     9.000000
+Value     7.000000  Value     9.000000
+Value     7.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         14.731534189  0.000000132
+Sign                        5  0.001953125
+Signed Rank                55  0.005062153
+
+                        _AGE_G=3
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  5    Sum Weights                        5
+Mean                        7.000000    Sum Observations           35.000000
+Std Deviation               1.581139    Variance                    2.500000
+Skewness                    0.000000    Kurtosis                   -1.200000
+Uncorrected SS            255.000000    Corrected SS               10.000000
+Coeff Variation            22.587698    Std Error Mean              0.707107
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.000000  Std Deviation  1.581139
+Median    7.000000  Variance       2.500000
+Mode      5.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      8.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     5.000000
+Value     6.000000  Value     6.000000
+Value     7.000000  Value     7.000000
+Value     8.000000  Value     8.000000
+Value     9.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         9.899494937  0.000584411
+Sign                      2.5    0.0625
+Signed Rank                15  0.04311431
+
+
+                        _AGE_G=4
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  6    Sum Weights                        6
+Mean                        6.833333    Sum Observations           41.000000
+Std Deviation               0.752773    Variance                    0.566667
+Skewness                    0.312570    Kurtosis                   -0.103806
+Uncorrected SS            283.000000    Corrected SS                2.833333
+Coeff Variation            11.016185    Std Error Mean              0.307318
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.833333  Std Deviation  0.752773
+Median    7.000000  Variance       0.566667
+Mode      7.000000  Range          2.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      6.000000
+1%          6.000000
+5%          6.000000
+10%         6.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      7.000000
+90%         8.000000
+95%         8.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     6.000000  Value     6.000000
+Value     6.000000  Value     7.000000
+Value     7.000000  Value     7.000000
+Value     7.000000  Value     7.000000
+Value     7.000000  Value     8.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         22.235371926  0.000003418
+Sign                        3   0.03125
+Signed Rank                21  0.027707754
+
+
+                        _AGE_G=5
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  7    Sum Weights                        7
+Mean                        6.285714    Sum Observations           44.000000
+Std Deviation               1.112697    Variance                    1.238095
+Skewness                    0.248875    Kurtosis                   -0.944379
+Uncorrected SS            284.000000    Corrected SS                7.428571
+Coeff Variation            17.702002    Std Error Mean              0.420560
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.285714  Std Deviation  1.112697
+Median    6.000000  Variance       1.238095
+Mode      5.000000  Range          3.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      5.000000
+50% Median  6.000000
+75% Q3      7.000000
+90%         8.000000
+95%         8.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     6.000000
+Value     5.000000  Value     6.000000
+Value     6.000000  Value     7.000000
+Value     6.000000  Value     7.000000
+Value     7.000000  Value     8.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         14.946056851  0.000005648
+Sign                      3.5  0.015625
+Signed Rank                28  0.017960449
+
+
+                        _AGE_G=6
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  7    Sum Weights                        7
+Mean                        7.285714    Sum Observations           51.000000
+Std Deviation               1.603567    Variance                    2.571429
+Skewness                   -0.304876    Kurtosis                   -1.832099
+Uncorrected SS            387.000000    Corrected SS               15.428571
+Coeff Variation            22.009749    Std Error Mean              0.606092
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.285714  Std Deviation  1.603567
+Median    8.000000  Variance       2.571429
+Mode      6.000000  Range          4.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  8.000000
+75% Q3      9.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     6.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     8.000000  Value     9.000000
+Value     8.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         12.02081528  0.000020105
+Sign                      3.5  0.015625
+Signed Rank                28  0.017960449
+
+                        SEX=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 16    Sum Weights                       16
+Mean                        7.000000    Sum Observations          112.000000
+Std Deviation               1.154701    Variance                    1.333333
+Skewness                   -0.296923    Kurtosis                   -0.570330
+Uncorrected SS            804.000000    Corrected SS               20.000000
+Coeff Variation            16.495722    Std Error Mean              0.288675
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.000000  Std Deviation  1.154701
+Median    7.000000  Variance       1.333333
+Mode      7.000000  Range          4.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 5.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      8.000000
+90%         8.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     8.000000
+Value     5.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         24.248711306         0
+Sign                        8  0.000030518
+Signed Rank               136  0.000437863
+
+
+                        SEX=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                        6.555556    Sum Observations           59.000000
+Std Deviation               1.509231    Variance                    2.277778
+Skewness                    0.985803    Kurtosis                   -0.258520
+Uncorrected SS            405.000000    Corrected SS               18.222222
+Coeff Variation            23.022166    Std Error Mean              0.503077
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.555556  Std Deviation  1.509231
+Median    6.000000  Variance       2.277778
+Mode      6.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  6.000000
+75% Q3      7.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     6.000000
+Value     5.000000  Value     6.000000
+Value     6.000000  Value     7.000000
+Value     6.000000  Value     9.000000
+Value     6.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         13.030920077  0.000001141
+Sign                      4.5  0.00390625
+Signed Rank                45  0.007685883
+
+                        ASTHMA3=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 13    Sum Weights                       13
+Mean                        7.000000    Sum Observations           91.000000
+Std Deviation               1.080123    Variance                    1.166667
+Skewness                    0.000000    Kurtosis                   -0.077922
+Uncorrected SS            651.000000    Corrected SS               14.000000
+Coeff Variation            15.430335    Std Error Mean              0.299572
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.000000  Std Deviation  1.080123
+Median    7.000000  Variance       1.166667
+Mode      7.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         6.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      8.000000
+90%         8.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     7.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     6.000000  Value     8.000000
+Value     7.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         23.366642891         0
+Sign                      6.5  0.000244141
+Signed Rank                91  0.001473911
+
+
+                        ASTHMA3=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                        6.666667    Sum Observations           80.000000
+Std Deviation               1.497473    Variance                    2.242424
+Skewness                    0.490917    Kurtosis                   -1.226954
+Uncorrected SS            558.000000    Corrected SS               24.666667
+Coeff Variation            22.462089    Std Error Mean              0.432283
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.666667  Std Deviation  1.497473
+Median    6.000000  Variance       2.242424
+Mode      6.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      5.500000
+50% Median  6.000000
+75% Q3      8.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     7.000000
+Value     5.000000  Value     8.000000
+Value     5.000000  Value     8.000000
+Value     6.000000  Value     9.000000
+Value     6.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         15.421992019  0.000000009
+Sign                        6  0.000488281
+Signed Rank                78  0.002217859
+
+                        BMICAT=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  6    Sum Weights                        6
+Mean                        6.000000    Sum Observations           36.000000
+Std Deviation               1.095445    Variance                    1.200000
+Skewness                    1.369306    Kurtosis                    2.500000
+Uncorrected SS            222.000000    Corrected SS                6.000000
+Coeff Variation            18.257419    Std Error Mean              0.447214
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.000000  Std Deviation  1.095445
+Median    6.000000  Variance       1.200000
+Mode      6.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      5.000000
+50% Median  6.000000
+75% Q3      6.000000
+90%         8.000000
+95%         8.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     5.000000
+Value     5.000000  Value     6.000000
+Value     6.000000  Value     6.000000
+Value     6.000000  Value     6.000000
+Value     6.000000  Value     8.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         13.416407865  0.000041173
+Sign                        3   0.03125
+Signed Rank                21  0.027707754
+
+
+                        BMICAT=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  6    Sum Weights                        6
+Mean                        7.333333    Sum Observations           44.000000
+Std Deviation               1.632993    Variance                    2.666667
+Skewness                   -0.382733    Kurtosis                   -1.481250
+Uncorrected SS            336.000000    Corrected SS               13.333333
+Coeff Variation            22.268089    Std Error Mean              0.666667
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.333333  Std Deviation  1.632993
+Median    7.500000  Variance       2.666667
+Mode      9.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      6.000000
+50% Median  7.500000
+75% Q3      9.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     6.000000
+Value     6.000000  Value     7.000000
+Value     7.000000  Value     8.000000
+Value     8.000000  Value     9.000000
+Value     9.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t                11  0.000108052
+Sign                        3   0.03125
+Signed Rank                21  0.027707754
+
+
+                        BMICAT=3
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  7    Sum Weights                        7
+Mean                        7.142857    Sum Observations           50.000000
+Std Deviation               1.214986    Variance                    1.476190
+Skewness                    0.414182    Kurtosis                   -1.525286
+Uncorrected SS            366.000000    Corrected SS                8.857143
+Coeff Variation            17.009801    Std Error Mean              0.459221
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.142857  Std Deviation  1.214986
+Median    7.000000  Variance       1.476190
+Mode      6.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      6.000000
+1%          6.000000
+5%          6.000000
+10%         6.000000
+25% Q1      6.000000
+50% Median  7.000000
+75% Q3      8.000000
+90%         9.000000
+95%         9.000000
+99%         9.000000
+100% Max    9.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     6.000000  Value     6.000000
+Value     6.000000  Value     7.000000
+Value     6.000000  Value     8.000000
+Value     7.000000  Value     8.000000
+Value     8.000000  Value     9.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         15.554275421  0.00000447
+Sign                      3.5  0.015625
+Signed Rank                28  0.017960449
+
+
+                        BMICAT=4
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  SLEPTIM1
+
+                                                        Moments
+
+N                                  6    Sum Weights                        6
+Mean                        6.833333    Sum Observations           41.000000
+Std Deviation               0.983192    Variance                    0.966667
+Skewness                   -1.437962    Kurtosis                    3.602854
+Uncorrected SS            285.000000    Corrected SS                4.833333
+Coeff Variation            14.388177    Std Error Mean              0.401386
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.833333  Std Deviation  0.983192
+Median    7.000000  Variance       0.966667
+Mode      7.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.000000
+1%          5.000000
+5%          5.000000
+10%         5.000000
+25% Q1      7.000000
+50% Median  7.000000
+75% Q3      7.000000
+90%         8.000000
+95%         8.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.000000  Value     7.000000
+Value     7.000000  Value     7.000000
+Value     7.000000  Value     7.000000
+Value     7.000000  Value     7.000000
+Value     7.000000  Value     8.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         17.02432337  0.000012795
+Sign                        3   0.03125
+Signed Rank                21  0.027707754
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_smoke_grouping_recode",
+  "source_file": "107_Create_Binary_Smoke_Var.sas",
+  "source_blob_sha": "740b64ed33f362a2174f6ae3f1d34936dd86fd6c",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "Derives the smoker indicator (neversmk/smkgrp) from SMOKE100 and SMOKDAY2, then collapses marital, education, general-health, income, race, exercise, health-plan and BMI into analytic grouping variables, validating each with a PROC FREQ list crosstab against its source. Original reads r.brfss_g over an external libname; autoexec stands in a 15-row mock brfss_g carrying the prior DIABETE4 recode. All recode and PROC FREQ logic unchanged."
+}

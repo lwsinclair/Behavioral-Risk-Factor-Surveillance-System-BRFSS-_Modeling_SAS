@@ -1,0 +1,147 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA brfss_i
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote brfss_i (15 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq__age_g.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_j
+
+
+NOTE: Read 15 rows from brfss_i.
+NOTE: Wrote brfss_j (15 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_age2__age_g.spec.json
+NOTE: ODS plot written: freq_mosaic_age3__age_g.spec.json
+NOTE: ODS plot written: freq_mosaic_age4__age_g.spec.json
+NOTE: ODS plot written: freq_mosaic_age5__age_g.spec.json
+NOTE: ODS plot written: freq_mosaic_age6__age_g.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_income3.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_k
+
+
+NOTE: Read 15 rows from brfss_j.
+NOTE: Wrote brfss_k (15 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_inc1_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc2_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc3_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc4_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc5_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc6_income3.spec.json
+NOTE: ODS plot written: freq_mosaic_inc7_income3.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_racegrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_l
+
+
+NOTE: Read 15 rows from brfss_k.
+NOTE: Wrote brfss_l (15 rows, 31 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_black_racegrp.spec.json
+NOTE: ODS plot written: freq_mosaic_asian_racegrp.spec.json
+NOTE: ODS plot written: freq_mosaic_othrrace_racegrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_margrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_m
+
+
+NOTE: Read 15 rows from brfss_l.
+NOTE: Wrote brfss_m (15 rows, 33 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_nevermar_margrp.spec.json
+NOTE: ODS plot written: freq_mosaic_formermar_margrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_edgroup.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_n
+
+
+NOTE: Read 15 rows from brfss_m.
+NOTE: Wrote brfss_n (15 rows, 35 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_lowed_edgroup.spec.json
+NOTE: ODS plot written: freq_mosaic_somecoll_edgroup.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_bmicat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_o
+
+
+NOTE: Read 15 rows from brfss_n.
+NOTE: Wrote brfss_o (15 rows, 38 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_undwt_bmicat.spec.json
+NOTE: ODS plot written: freq_mosaic_ovwt_bmicat.spec.json
+NOTE: ODS plot written: freq_mosaic_obese_bmicat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_genhlth2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_p
+
+
+NOTE: Read 15 rows from brfss_o.
+NOTE: Wrote brfss_p (15 rows, 40 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_fairhlth_genhlth2.spec.json
+NOTE: ODS plot written: freq_mosaic_poorhlth_genhlth2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_smkgrp.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA brfss_q
+
+
+NOTE: Read 15 rows from brfss_p.
+NOTE: Wrote brfss_q (15 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_asthmaflag_asthma3.spec.json
+NOTE: ODS plot written: freq_mosaic_diabflag_diabete4.spec.json
+NOTE: ODS plot written: freq_mosaic_male_sex.spec.json
+NOTE: ODS plot written: freq_mosaic_smoker_smkgrp.spec.json
+NOTE: ODS plot written: freq_mosaic_noexer_exerany3.spec.json
+NOTE: ODS plot written: freq_mosaic_noplan_hlthpln2.spec.json
+NOTE: PROC FREQ statement used.

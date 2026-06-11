@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_oneway_anova_glm",
+  "source_file": "403_One-way ANOVAs.sas",
+  "source_blob_sha": "69bf64eda409b65be3ee265e16cae8af58956433",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "One-way ANOVA of mean sleep time (SLEPTIM1) across five grouping factors (age group, race, marital status, BMI category, general health) using PROC ANOVA CLASS/MODEL with ODS graphics, following the author's ANOVA block in 403. Original reads r.analytic from an external libname; autoexec rebuilds analytic by re-running the project's own 104-108 recode chain over a balanced 90-row mock BRFSS 2014 extract. PROC ANOVA logic unchanged; the author's stratifying factors are exercised in turn."
+}

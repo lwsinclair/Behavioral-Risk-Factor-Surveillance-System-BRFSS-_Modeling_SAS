@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_ttest_analysis",
+  "source_file": "402_T-test_Analysis.sas",
+  "source_blob_sha": "42cf58c2f205113fd051095fa9d11c5f78d03ec2",
+  "source_commit": "8746cdaae8e4a1dcc9a053d7933202ae0c47f24f",
+  "tier": "mock_data",
+  "notes": "Two-sample t-tests of mean sleep time (SLEPTIM1) by diabetes status, sex, and asthma status using PROC TTEST CLASS/VAR. Output covers the pooled and Satterthwaite tests plus the folded-F equality-of-variances test. Original reads r.analytic from an external libname; autoexec rebuilds analytic by re-running the project's own 104-108 recode chain over a balanced 90-row mock BRFSS 2014 extract. PROC TTEST logic unchanged."
+}

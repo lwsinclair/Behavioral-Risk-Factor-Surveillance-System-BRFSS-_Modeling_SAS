@@ -1,0 +1,18 @@
+                                                   The FREQ Procedure
+
+Table of DIABETE3 by DIABETE4
+
+DIABETE3    DIABETE4    Frequency    Percent    Cumulative    Cumulative
+                                                 Frequency       Percent
+----------------------------------------------------------------
+1           1                   5     33.33             5        33.33
+1           2                   0      0.00             5        33.33
+2           1                   4     26.67             9        60.00
+2           2                   0      0.00             9        60.00
+3           1                   0      0.00             9        60.00
+3           2                   3     20.00            12        80.00
+4           1                   0      0.00            12        80.00
+4           2                   3     20.00            15       100.00
+
+Total Frequency = 15
+
